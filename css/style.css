@@ -38,8 +38,8 @@ h2 { font-size: 26px; margin: 32px 0 12px; }
 .project { padding: 20px; border: 1px solid #d0d7de; border-radius: 12px; background: #fff; }
 .project h3 { margin-top: 0; }
 .project a { color: #0f766e; font-weight: 600; }
-footer { padding: 28px; text-align: center; background: #f6f8fa; }
-footer a { color: #0f766e; }
+footer { padding: 28px; text-align: center; background: #1f2328; color: #e6edf3; }
+footer a { color: #5eead4; }
 
 @media (max-width: 600px) {
   .hero { padding: 40px 16px 28px; }
