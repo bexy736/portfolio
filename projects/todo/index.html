@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="data:,">
+  <title>Список дел — Қонысбай Бекдияр</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <h1>Список дел</h1>
+
+    <form id="form">
+      <input id="input" placeholder="Что нужно сделать?" autocomplete="off" aria-label="Текст задачи">
+      <select id="priority" aria-label="Приоритет">
+        <option value="high">Высокий</option>
+        <option value="medium" selected>Средний</option>
+        <option value="low">Низкий</option>
+      </select>
+      <button type="submit">Добавить</button>
+    </form>
+    <p id="formError" class="form-error"></p>
+
+    <div class="filters">
+      <button type="button" class="filter active" data-filter="all">Все</button>
+      <button type="button" class="filter" data-filter="active">Активные</button>
+      <button type="button" class="filter" data-filter="done">Выполненные</button>
+    </div>
+
+    <ul id="list"></ul>
+    <p id="counter"></p>
+    <p class="hint">Двойной щелчок по тексту — редактировать, Enter — сохранить, Escape — отменить</p>
+  </main>
+  <script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="data:,">
+  <title>Секундомер и таймер — Қонысбай Бекдияр</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Секундомер и таймер</h1>
+
+  <main class="tools">
+    <section class="card">
+      <h2>Секундомер</h2>
+      <div id="swDisplay" class="display">00:00.00</div>
+      <div class="buttons">
+        <button id="swStart" type="button">Старт</button>
+        <button id="swPause" type="button" disabled>Пауза</button>
+        <button id="swLap" type="button" disabled>Круг</button>
+        <button id="swReset" type="button" disabled>Сброс</button>
+      </div>
+      <ul id="laps"></ul>
+    </section>
+
+    <section class="card">
+      <h2>Таймер</h2>
+      <div class="inputs">
+        <label>Минуты <input id="tMin" type="number" min="0" value="0"></label>
+        <label>Секунды <input id="tSec" type="number" min="0" max="59" value="15"></label>
+      </div>
+      <div id="tDisplay" class="display">00:15</div>
+      <div class="buttons">
+        <button id="tStart" type="button">Старт</button>
+        <button id="tStop" type="button" disabled>Стоп</button>
+      </div>
+      <p id="tMessage" class="message"></p>
+    </section>
+  </main>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

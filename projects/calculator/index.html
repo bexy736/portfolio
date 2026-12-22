@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="data:,">
+  <title>Калькулятор — Қонысбай Бекдияр</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="calc">
+    <h1>Калькулятор</h1>
+
+    <div class="screen">
+      <div id="expression"></div>
+      <div id="display">0</div>
+    </div>
+
+    <div class="keys">
+      <button id="clearBtn" class="service">C</button>
+      <button id="backBtn" class="service">⌫</button>
+      <button class="op" data-op="%">%</button>
+      <button class="op" data-op="/">÷</button>
+
+      <button class="digit" data-value="7">7</button>
+      <button class="digit" data-value="8">8</button>
+      <button class="digit" data-value="9">9</button>
+      <button class="op" data-op="*">×</button>
+
+      <button class="digit" data-value="4">4</button>
+      <button class="digit" data-value="5">5</button>
+      <button class="digit" data-value="6">6</button>
+      <button class="op" data-op="-">−</button>
+
+      <button class="digit" data-value="1">1</button>
+      <button class="digit" data-value="2">2</button>
+      <button class="digit" data-value="3">3</button>
+      <button class="op" data-op="+">+</button>
+
+      <button class="digit zero" data-value="0">0</button>
+      <button id="dotBtn" class="digit-like">.</button>
+      <button id="equalsBtn">=</button>
+    </div>
+
+    <section class="history-box">
+      <div class="history-head">
+        <h2>Последние операции</h2>
+        <button id="clearHistoryBtn">Очистить историю</button>
+      </div>
+      <ul id="history"></ul>
+      <p id="stats">Операций пока нет</p>
+    </section>
+  </main>
+  <script src="main.js"></script>
+</body>
+</html>
